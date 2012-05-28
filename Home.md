@@ -1,5 +1,13 @@
 Welcome to the Reliant wiki!
 
+TOC
+===
+
+
+
+What is Reliant?
+================
+
 Reliant is a Dependency Injection ([DI](http://martinfowler.com/articles/injection.html "Martin Fowler never lies")) 
 framework for Objective-C, both for OS X and iOS. Its goal is to make it's use as simple
 as possible, while not limiting it's possibilities. It aims to have as little impact as
@@ -20,5 +28,3 @@ Reliant is an answer to these questions.
 community. Although we consider the latest version to be pretty complete, there is still
 room for improvement. Obviously, since this is open source, do feel free to add your own
 insights/ideas/remarks/opinions.
-
-[Overall architecture](https://github.com/mikeseghers/Reliant/wiki/Overall Architecture)
