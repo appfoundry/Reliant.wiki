@@ -5,4 +5,4 @@ community. Although we consider the latest version to be pretty complete, there 
 room for improvement. Obviously, since this is open source, do feel free to add your own
 insights/ideas/remarks/opinions.
 
-You can read the full user documentation on Reliant's [here](http://mikeseghers.github.com/Reliant)
+You can read the full user documentation on Reliant's [here](https://github.com/idamediafoundry/Reliant).
