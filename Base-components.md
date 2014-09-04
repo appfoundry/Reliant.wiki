@@ -21,6 +21,8 @@ Objects in this scope will have only one instance for the object context they be
 
 When you define an object as singleton, it should not hold state. This is important, because once a singleton object holds state, that state has the potential of becoming shared state between different components on different threads. This often causes unwanted side effects and concurrency problems.
 
+### Eager or lazy?
+
 Reliant further identifies eager and lazy singletons. Eager means that they will be instantiated when the application context is started, lazy means they will be instantiated *Just-in-Time*, when they are needed.
 
 Prototype
