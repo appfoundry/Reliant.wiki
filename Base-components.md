@@ -28,5 +28,15 @@ Prototype
 
 A prototype is the exact opposite of a singleton in that it will be created each time it is requested from the object context. These objects can keep state. Be careful though! If you inject a prototype into a singleton, the prototype's lifecycle is bound to that singleton! As a result, you probably should never inject a prototype into a singleton.
 
-To see how all these components are glued together, please read our [readme](https://github.com/appfoundry/Reliant) and our wiki page about the [OCSConfiguratorFromClass](ConfiguratorFromClass)
+Context hierarchy
+-----------------
+
+An object context can also have a parent context. Whenever a context cannot find an object for a given name or alias, it will consult its parent context for that object. This also means that a child context can override an object definition of its parent.
+
+Parent contexts are useful when you look at your application in modules. Each module might have its own context. These contexts hold only those objects relevant to their specific module. Now, if each module needs the same object, you can define that object in a separate context, and make that context parent of all the module contexts. Please have a look at our example application, which gives you a quick overview on how to set this up.
+
+Related pages
+-------------
+
+To see how all these components are glued together, please read our [readme](https://github.com/appfoundry/Reliant), our wiki page about the [OCSConfiguratorFromClass](ConfiguratorFromClass) and our [Example application](https://github.com/appfoundry/Reliant/tree/master/Example)
 
