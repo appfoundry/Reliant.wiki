@@ -19,7 +19,7 @@ Objects in this scope will have only one instance for the object context they be
 
 > Do not think of these as the pure singleton. Typically in Objective C, a pure singleton has a static `sharedClassName` method, which always returns the same instance. The best known singleton in iOS is UIApplication. Pure singletons however are often being referred to as anti-patterns, because they open doors to keeping global state and worse, they make it hard to decouple code from this singleton. Because of these remarks, it is important to note that a singleton scope does not force your object to be a pure singleton, it merely defines the object instance as unique to a specific context.
 
-When you define an object as singleton, it should be an object that does not hold state. This is important, because once a singleton object holds state, that state becomes more or less global state. We all know global state is bad.
+When you define an object as singleton, it should not hold state. This is important, because once a singleton object holds state, that state has the potential of becoming shared state between different components on different threads. This often causes unwanted side effects and concurrency problems.
 
 Reliant further identifies eager and lazy singletons. Eager means that they will be instantiated when the application context is started, lazy means they will be instantiated *Just-in-Time*, when they are needed.
 
