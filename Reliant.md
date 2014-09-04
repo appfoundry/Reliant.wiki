@@ -1,0 +1,16 @@
+Welcome to the Reliant wiki
+===========================
+
+If you don't like to read, and want to get started right away, check our [readme](https://github.com/appfoundry/Reliant)
+
+* [Why?](Why)
+* [Architecture](Architecture)
+* [ConfiguratorFromClass](ConfiguratorFromClass)
+* [ObjectContext](ObjectContext)
+* [Injection](Injection)
+* [Code snippets](Code snippets)
+
+
+
+
+
