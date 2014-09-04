@@ -38,5 +38,5 @@ Parent contexts are useful when you look at your application in modules. Each mo
 Related pages
 -------------
 
-To see how all these components are glued together, please read our [readme](https://github.com/appfoundry/Reliant), our wiki page about the [OCSConfiguratorFromClass](ConfiguratorFromClass) and our [Example application](https://github.com/appfoundry/Reliant/tree/master/Example)
+To see how all these components are glued together, please read our [readme](https://github.com/appfoundry/Reliant), our wiki page about the [OCSConfiguratorFromClass](ConfiguratorFromClass) and our [Example application](https://github.com/appfoundry/Reliant/tree/master/Example). For a full overview of Reliant's classes, checkout [cocoadocs.org](http://cocoadocs.org/docsets/Reliant)
 
