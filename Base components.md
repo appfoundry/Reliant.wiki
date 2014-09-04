@@ -28,5 +28,5 @@ Prototype
 
 A prototype is the exact opposite of a singleton in that it will be created each time it is requested from the object context. These objects can keep state. Be careful though! If you inject a prototype into a singleton, the prototype's lifecycle is bound to that singleton! As a result, you probably should never inject a prototype into a singleton.
 
-To see how all these components are glued together, please read our [readme](https://github.com/appfoundry/Reliant) and our wiki page about the [OCSConfiguratorFromClass](OCSConfiguratorFromClass)
+To see how all these components are glued together, please read our [readme](https://github.com/appfoundry/Reliant) and our wiki page about the [OCSConfiguratorFromClass](ConfiguratorFromClass)
 
