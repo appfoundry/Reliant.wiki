@@ -91,7 +91,7 @@ with a certain signature:
 }
 ```
 
-> By default, two aliases are already registered for each object. They take the form of the key in uppercase (eg. FOO, BAR, FOOBAR, ...) and the key starting with a lowercase (eg. foo, bar, fooBar, ...). Aliases must be unique within the same context, and should also never be equal to an object key. If an attempt is made to add a duplicate, an exception will be raised. The automatically added aliases, will only be added if they are not a duplicate of the key.
+> By default, two aliases are already registered for each object. They take the form of the key in uppercase (eg. **FOO**, **BAR**, **FOOBAR**, ...) and the key starting with a lowercase (eg. **foo**, **bar**, **fooBar**, ...). Aliases must be unique within the same context, and should also never be equal to an object key. If an attempt is made to add a duplicate, an exception will be raised. The automatically added aliases, will only be added if they are not a duplicate of the key.
 
 #### Defining a parent context
 
