@@ -65,7 +65,7 @@ To create eager singletons, add this kind of method:
 }
 ```
 
-The difference between lazy an eager singletons is explained [here](Base components#Eager or lazy).
+The difference between lazy an eager singletons is explained [here](Base components#eager-or-lazy).
 
 #### Defining prototypes
 
