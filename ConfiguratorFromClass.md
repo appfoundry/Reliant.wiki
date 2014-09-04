@@ -14,7 +14,7 @@ methods, you will need to follow some naming conventions. `OCSConfiguratorFromCl
 - (NSArray *) aliasesFor/*YourObjectKey*/;//Alias definitions
 ```
 
-> For your convenience we created some [xCode snippets](#xcode-snippets) to help you create these methods.
+> For your convenience we created some [xCode snippets](Code snippets) to help you create these methods.
 
 Each of these methods are defined in an standard Objective C class, which extends NSObject. It can optionally conform to `OCSConfigurationClass`. You don't need to expose the methods in the class's header file, but you can if you feel the urge.
 
