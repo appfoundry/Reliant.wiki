@@ -2,7 +2,7 @@ The `OCSConfiguratorFromClass`is a ready-made `OCSConfigurator` implementation. 
 
 > If you don't know what an `OCSConfigurator` or `OCSObjectFactory` is, and you are eager to learn, you should probably read [this](Base components) first.
 
-The idea behind the `OCSConfiguratorFromClass` is to give you a programatic way to define objects. This makes the use of external configuration files and/or macros obsolete, which yields more robust code. Since it is a class you can even write unit tests for it!
+The idea behind the `OCSConfiguratorFromClass` is to give you a programmatic way to define objects. This makes the use of external configuration files and/or macros obsolete, which yields more robust code. Since it is a class you can even write unit tests for it!
 
 The methods in this class will be responsible for creating your objects. In order for the framework to detect these
 methods, you will need to follow some naming conventions. `OCSConfiguratorFromClass` will detect 4 kinds of methods to define objects. (Replace YourObjectKey each time with a unique name)
