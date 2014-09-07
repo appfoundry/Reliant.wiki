@@ -1,6 +1,6 @@
 The `OCSConfiguratorFromClass`is a ready-made `OCSConfigurator` implementation. It uses the information found in a class provided by your application. The provided class will at the same time serve as the `OCSObjectFactory`, hence we will call it a factory class.
 
-> If you don't know what an `OCSConfigurator` or `OCSObjectFactory` is, and you are eager to learn, you should probably first read [this](Base components) first.
+> If you don't know what an `OCSConfigurator` or `OCSObjectFactory` is, and you are eager to learn, you should probably read [this](Base components) first.
 
 The idea behind the `OCSConfiguratorFromClass` is to give you a programatic way to define objects. This makes the use of external configuration files and/or macros obsolete, which yields more robust code. Since it is a class you can even write unit tests for it!
 
