@@ -44,7 +44,7 @@ If your implementation has a need for ignoring properties you can implement the 
         excludedProps = @[@"ignoredProperty1", @"ignoredProperty2"];
     });
     
-    //it's important here to call this method on super, as reliant has it's own category on NSObject
+    //it's important here to call this method on super, as Reliant has it's own category on NSObject
     return [super ocsReliantShouldIgnorePropertyWithName:name] || [excludedProps containsObject:name];
 }
 ```
