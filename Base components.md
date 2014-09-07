@@ -8,7 +8,7 @@ Reliant makes sure no two objects have the same name or alias within the same co
 
 An object context uses an `OCSObjectFactory` to create objects based on the definitions provided by the context's configurator.
 
-A context can keeps track of objects through `OCSScope` objects. Out-of-the-box, Reliant provides two scope implementations, singleton and prototype.
+A context can keep track of objects through `OCSScope` objects. Out-of-the-box, Reliant provides two scope implementations: singleton and prototype.
 
 > The names of these scopes were taken from well known [design patterns](http://en.wikipedia.org/wiki/Software_design_pattern#Classification_and_list)
 
