@@ -3,7 +3,7 @@
 All objects created in an object context will be injected after their creation. Reliant will scan your object's properties. If a writable property's name matches with a key or an alias for an object in the object context, and if its current value is nil, the matching object will be injected in this property. All other properties
 will be left alone. This will be done for the entire class hierarchy of the instance.
 
-#### Injecting objects that are not know to the application context
+#### Injecting objects that are not know to the object context
 
 You can use the injection mechanism described above on objects which are not setup in the 
 object context. A good example would be a UIViewController. Reliant has a category on NSObject which enables you to inject any object, as long as it can find a context.
