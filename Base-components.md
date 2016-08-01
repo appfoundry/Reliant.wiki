@@ -23,7 +23,7 @@ When you define an object as singleton, it should not hold state. This is import
 
 ### Eager or lazy?
 
-Reliant further identifies eager and lazy singletons. Eager means that they will be instantiated when the application context is started, lazy means they will be instantiated *Just-in-Time*, when they are needed.
+Reliant further identifies eager and lazy singletons. Eager means that they will be instantiated when the object context is started, lazy means they will be instantiated *Just-in-Time*, when they are needed.
 
 Prototype
 ---------
